@@ -94,7 +94,6 @@ https://machinesitalia.org/event/fabtech-expo-2024
 https://machinesitalia.org/event/fabtech-expo-2025
 https://machinesitalia.org/event/fabtech-expo-2026
 https://machinesitalia.org/event/fabtech-mexico-2025
-https://machinesitalia.org/event/fespa-2024
 https://machinesitalia.org/event/fiere-zootecniche-internazionali-2025
 https://machinesitalia.org/event/focus-conference-humanoid-robot-forum-2025
 https://machinesitalia.org/event/formnext-chicago-2025
@@ -104,7 +103,6 @@ https://machinesitalia.org/event/glassbuild-america-2026
 https://machinesitalia.org/event/glasstech-canada-2025
 https://machinesitalia.org/event/greenplast-2025
 https://machinesitalia.org/event/hostmilano-2025
-https://machinesitalia.org/event/humanoid-robot-forum-2024
 https://machinesitalia.org/event/imts-international-manufacturing-technology-show-2026
 https://machinesitalia.org/event/imts-spark-international-manufacturing-technology-show-2020
 https://machinesitalia.org/event/industrial-transformation-mexico-2024
@@ -117,6 +115,7 @@ https://machinesitalia.org/event/iwf-international-woodworking-fair-2026
 https://machinesitalia.org/event/join-us-italian-night-imts-2026
 https://machinesitalia.org/event/lamiera-2025
 https://machinesitalia.org/event/macfrut-2025
+https://machinesitalia.org/event/machines-italia-buildings-show-2026
 https://machinesitalia.org/event/machines-italia-gold-level-partner-adm-montreal-2026
 https://machinesitalia.org/event/marmomac-2025
 https://machinesitalia.org/event/marmomac-2026
@@ -220,14 +219,14 @@ https://machinesitalia.org/news-article/importazioni-usa-di-macchinari-analisi-i
 https://machinesitalia.org/news-article/ipack-ima-prepares-intense-international-promotion-2017
 https://machinesitalia.org/news-article/ipack-ima-presents-new-features-2018-show-interpack
 https://machinesitalia.org/news-article/italia-si-conferma-secondo-fornitore-di-macchinari-limballaggio-messico
+https://machinesitalia.org/news-article/italian-ev-innovation-accelerates-alpitronic-invests-34-million-south-carolina
 https://machinesitalia.org/news-article/italian-hvac-manufacturer-aermec-invests-15-million-first-us-production-facility
 https://machinesitalia.org/news-article/italian-manufacturer-errecinque-invests-5-million-south-carolina
+https://machinesitalia.org/news-article/italian-manufacturer-refas-invests-16-million-mississippi-expansion
 https://machinesitalia.org/news-article/italian-manufacturer-semar-powers-mississippi-first-us-facility
 https://machinesitalia.org/news-article/italian-manufacturer-vulcaflex-breaks-ground-70-million-alabama-facility
 https://machinesitalia.org/news-article/italian-trade-agency-ucimu-fact-finding-tour-2017-ohio-and-alabama-video-online
 https://machinesitalia.org/news-article/italy-canada-growth-resilience-and-new-horizons-italian-industrial-technology
-https://machinesitalia.org/news-article/italys-2a-usa-expands-auburn-alabama-facility-32-million-investment
-https://machinesitalia.org/news-article/lamiera-presents-sound-innovation-applications-exhibit-excellent-start-new-edition
 https://machinesitalia.org/news-article/meet-vitrum-2021-where-glass-industry-comes-alive-next-edition-vitrum-revealed-ready
 https://machinesitalia.org/news-article/merlo-america-takes-us-dealers-italy
 https://machinesitalia.org/news-article/mexico-enters-top-10-worldwide-attracting-foreign-direct-investment
