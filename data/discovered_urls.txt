@@ -70,6 +70,7 @@ https://machinesitalia.org/event/canadian-concrete-expo-2025
 https://machinesitalia.org/event/canadian-manufacturing-technology-show-cmts-2025
 https://machinesitalia.org/event/castexpo-metalcasting-congress-2025
 https://machinesitalia.org/event/cersaie-2025-international-exhibition-ceramic-tile-and-bathroom-furnishings
+https://machinesitalia.org/event/complimentary-trip-sigep-2018
 https://machinesitalia.org/event/conexpo-conagg-2026
 https://machinesitalia.org/event/coverings-2025
 https://machinesitalia.org/event/coverings-2026
@@ -84,7 +85,6 @@ https://machinesitalia.org/event/emo-milano-2027
 https://machinesitalia.org/event/equipment-automation-and-technology-show-food-beverage-eats
 https://machinesitalia.org/event/expo-agroalimentaria
 https://machinesitalia.org/event/expo-cihac
-https://machinesitalia.org/event/expo-cihac-2024
 https://machinesitalia.org/event/expo-cihac-2026
 https://machinesitalia.org/event/expo-manufactura
 https://machinesitalia.org/event/expo-pack-guadalajara
@@ -146,6 +146,7 @@ https://machinesitalia.org/event/smart-technology-expo-2026
 https://machinesitalia.org/event/tecna-2026-international-exhibition-technologies-and-supplies-surfaces
 https://machinesitalia.org/event/tise-stone-expo-2025
 https://machinesitalia.org/event/tise-stone-expo-2026
+https://machinesitalia.org/event/tise-stone-expo-2027
 https://machinesitalia.org/event/vitrum-2025-0
 https://machinesitalia.org/event/webinar-complimentary-2026-industrial-automation-trends-what-expect-coming-year
 https://machinesitalia.org/event/webinar-gratuito-il-made-italy-nord-america-tendenze-e-analisi-competitiva-del-settore-della
@@ -220,15 +221,14 @@ https://machinesitalia.org/news-article/discover-italian-mining-technology-pdac-
 https://machinesitalia.org/news-article/il-ruolo-dellitalia-nellindustria-delle-calzature-guanajuato-tecnologia-innovazione-ed
 https://machinesitalia.org/news-article/ipack-ima-prepares-intense-international-promotion-2017
 https://machinesitalia.org/news-article/ipack-ima-presents-new-features-2018-show-interpack
-https://machinesitalia.org/news-article/italian-ev-innovation-accelerates-alpitronic-invests-34-million-south-carolina
 https://machinesitalia.org/news-article/italian-innovation-meets-canadian-industry-machines-italia-cme-2026
 https://machinesitalia.org/news-article/italian-manufacturer-refas-invests-16-million-mississippi-expansion
-https://machinesitalia.org/news-article/italian-manufacturer-semar-powers-mississippi-first-us-facility
 https://machinesitalia.org/news-article/italian-trade-agency-ucimu-fact-finding-tour-2017-ohio-and-alabama-video-online
-https://machinesitalia.org/news-article/italy-emtech-2015
 https://machinesitalia.org/news-article/macchinari-e-tecnologie-le-costruzioni-il-ruolo-strategico-dellitalia-nel-mercato
+https://machinesitalia.org/news-article/machines-italia-buildings-show-2026
 https://machinesitalia.org/news-article/meet-vitrum-2021-where-glass-industry-comes-alive-next-edition-vitrum-revealed-ready
 https://machinesitalia.org/news-article/record-breaking-initiatives-ita-and-machines-italia-canada-fall-2026
+https://machinesitalia.org/news-article/ucimu-sistemi-produrre-results-presented-7th-edition-survey-installed-base-machine
 https://machinesitalia.org/news-article/vitrum-2021-all-set-vitrum-2021-where-glass-technology-comes-alive-innovation-glass
 https://machinesitalia.org/news-popular
 https://machinesitalia.org/newsletter-articles
