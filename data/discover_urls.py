@@ -26,12 +26,10 @@ from bs4 import BeautifulSoup
 
 BASE = "https://machinesitalia.org"
 
-# Add any additional trusted domains/websites to crawl here (exact scheme + host).
 ALLOWED_BASES = [
     BASE,
 ]
 
-# Add full URLs from extra websites/pages here when expanding data sources.
 EXTRA_SEED_URLS: list[str] = []
 
 HEADERS = {
@@ -68,16 +66,6 @@ SEED_PAGES += [
     f"/event-archives?page={i}"
     for i in range(1, 11)
 ]
-
-# Optional seeds expand coverage (directories, Italian pages, extra pagination)
-# without failing the whole run if a path is absent or returns 404.
-OPTIONAL_SEEDS = [
-    "/companies",
-    "/associations",
-    "/it",
-]
-OPTIONAL_SEEDS += [f"/events?page={i}" for i in range(1, 6)]
-OPTIONAL_SEEDS += [f"/news?page={i}" for i in range(1, 6)]
 
 SITEMAP_URLS = [
     f"{BASE}/sitemap.xml",
@@ -247,23 +235,6 @@ def discover_urls() -> set[str]:
         for url in failed_seeds:
             print(f"  Failed seed: {url}", file=sys.stderr)
         sys.exit(1)
-
-    for path in OPTIONAL_SEEDS:
-        url = BASE + path
-        print(f"Checking optional seed: {url}", file=sys.stderr, flush=True)
-        try:
-            response = fetch_page(url)
-            all_urls.add(url)
-            links = find_links(response.text)
-            print(
-                f"  Found {len(links)} content links",
-                file=sys.stderr,
-                flush=True,
-            )
-            all_urls.update(links)
-        except Exception as exc:
-            print(f"  Skipped optional seed ({exc})", file=sys.stderr, flush=True)
-        time.sleep(SEED_DELAY)
 
     for url in EXTRA_SEED_URLS:
         parsed = urlparse(url)
