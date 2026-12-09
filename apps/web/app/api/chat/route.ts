@@ -2,13 +2,26 @@ import { NextRequest, NextResponse } from "next/server";
 
 export async function POST(request: NextRequest) {
   try {
-    const { question } = await request.json();
+    const { question, language, sessionId, history } = await request.json();
     if (!question?.trim()) {
       return NextResponse.json(
         { error: "Question is required" },
         { status: 400 }
       );
     }
+
+    const normalizedLanguage = language === "it" ? "it" : "en";
+    const sanitizedHistory = Array.isArray(history)
+      ? history
+          .filter(
+            (turn) =>
+              turn &&
+              typeof turn === "object" &&
+              (turn.role === "user" || turn.role === "assistant") &&
+              typeof turn.content === "string"
+          )
+          .slice(-10)
+      : [];
 
     const n8nResponse = await fetch(
       process.env.N8N_RETRIEVAL_WEBHOOK_URL!,
@@ -18,7 +31,10 @@ export async function POST(request: NextRequest) {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          question,
+          question: question.trim(),
+          language: normalizedLanguage,
+          sessionId: typeof sessionId === "string" ? sessionId : undefined,
+          history: sanitizedHistory,
         }),
       }
     );
