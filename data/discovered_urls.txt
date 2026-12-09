@@ -1,7 +1,5 @@
 https://machinesitalia.org/
 https://machinesitalia.org/about-us
-https://machinesitalia.org/admin/association/create
-https://machinesitalia.org/admin/flowxo-api-settings
 https://machinesitalia.org/ai-disclaimer
 https://machinesitalia.org/association/acimac
 https://machinesitalia.org/association/acimall
@@ -4217,7 +4215,6 @@ https://machinesitalia.org/sectors/power-transmission-and-motion-systems
 https://machinesitalia.org/sectors/printing-graphic-and-converting
 https://machinesitalia.org/sectors/textile-machinery
 https://machinesitalia.org/sectors/wood
-https://machinesitalia.org/slider-builder/admin/structure/revslider
 https://machinesitalia.org/test-new-page
 https://machinesitalia.org/universities
 https://machinesitalia.org/university/centro-ricerche-fiat-scpa
@@ -4229,6 +4226,4 @@ https://machinesitalia.org/university/liuc-universita-cattaneo
 https://machinesitalia.org/university/politecnico-di-milano
 https://machinesitalia.org/university/politecnico-di-milano-collaboration-italian-trade-agency-and-federmacchine
 https://machinesitalia.org/university/university-parma-italy
-https://machinesitalia.org/user/login
-https://machinesitalia.org/user/password
 https://machinesitalia.org/videos
