@@ -1,7 +1,6 @@
 https://machinesitalia.org/
 https://machinesitalia.org/about-us
 https://machinesitalia.org/admin/association/create
-https://machinesitalia.org/admin/flowxo-api-settings
 https://machinesitalia.org/ai-disclaimer
 https://machinesitalia.org/association/acimac
 https://machinesitalia.org/association/acimall
@@ -178,6 +177,7 @@ https://machinesitalia.org/company/biesse-spa
 https://machinesitalia.org/company/biesse-spa-0
 https://machinesitalia.org/company/biesse-spa-divisione-advanced-material
 https://machinesitalia.org/company/biggi-abrasivi-snc
+https://machinesitalia.org/company/bimac-srl
 https://machinesitalia.org/company/bimatech-srl
 https://machinesitalia.org/company/bimec-srl
 https://machinesitalia.org/company/binova-srl
@@ -1751,6 +1751,7 @@ https://machinesitalia.org/event/eima-international-2021-international-expositio
 https://machinesitalia.org/event/eima-international-2022-international-exposition-machinery-agriculture-and-gardening
 https://machinesitalia.org/event/eima-international-2024-international-exposition-machinery-agriculture-and-gardening
 https://machinesitalia.org/event/eima-international-2026-international-exposition-machinery-agriculture-and-gardening
+https://machinesitalia.org/event/eima-international-2028-international-agricultural-and-gardening-machinery-exposition
 https://machinesitalia.org/event/eima-show-umbria-2017
 https://machinesitalia.org/event/emo-2027-press-conference-imts-2026-chicago
 https://machinesitalia.org/event/emo-milano-2015-world-metalworking
@@ -1838,6 +1839,7 @@ https://machinesitalia.org/event/host-2011-international-exhibition-hospitality-
 https://machinesitalia.org/event/host-2017
 https://machinesitalia.org/event/host-2019
 https://machinesitalia.org/event/hostmilano-2025
+https://machinesitalia.org/event/hostmilano-2027
 https://machinesitalia.org/event/humanoid-robot-forum-2024
 https://machinesitalia.org/event/ift-11-annual-meeting-food-expo
 https://machinesitalia.org/event/imece-international-mechanical-engineering-conference-exposition-2019
@@ -1948,6 +1950,7 @@ https://machinesitalia.org/event/mecatronic-connection-2012-european-b2b-event-m
 https://machinesitalia.org/event/mecha-tronika-2013-mecatronica-control-automatizacion-y-electronica-ensamblaje
 https://machinesitalia.org/event/mecha-tronika-2013-mechatronics-controls-automation-embedded-electronics
 https://machinesitalia.org/event/mecspe-2026
+https://machinesitalia.org/event/mecspe-2027
 https://machinesitalia.org/event/metalworking-manufacturing-expo-arrives-winnipeg-manitoba
 https://machinesitalia.org/event/metalworking-manufacturing-expo-langley-british-columbia
 https://machinesitalia.org/event/metalworking-manufacturing-expo-ottawa-ontario
@@ -2011,6 +2014,7 @@ https://machinesitalia.org/event/precision-machining-technology-show-2021
 https://machinesitalia.org/event/print4all-2018
 https://machinesitalia.org/event/print4all-2021
 https://machinesitalia.org/event/print4all-2025
+https://machinesitalia.org/event/print4all-2027
 https://machinesitalia.org/event/print4all-conference-2019
 https://machinesitalia.org/event/print4all-conference-2026
 https://machinesitalia.org/event/printing-united-expo-2023
@@ -2033,6 +2037,7 @@ https://machinesitalia.org/event/robotics-summit-expo-2026
 https://machinesitalia.org/event/saie-2012-international-building-exhibition
 https://machinesitalia.org/event/salon-fluidtrans-compomac-2012
 https://machinesitalia.org/event/samoter-2026
+https://machinesitalia.org/event/samoter-2029
 https://machinesitalia.org/event/samulegno-bienal-de-tecnologias-y-maquinas-para-trabajar-la-madera
 https://machinesitalia.org/event/save-date-sept-10-eima-international-2024-press-conference
 https://machinesitalia.org/event/selectusa-2017
@@ -2049,6 +2054,7 @@ https://machinesitalia.org/event/simac-tanning-tech-2020
 https://machinesitalia.org/event/simac-tanning-tech-2022
 https://machinesitalia.org/event/simac-tanning-tech-2024
 https://machinesitalia.org/event/simac-tanning-tech-2025
+https://machinesitalia.org/event/simac-tanning-tech-2027
 https://machinesitalia.org/event/simacinternational-exhibition-machines-and-technologies-footwear-and-leathergoods-industries
 https://machinesitalia.org/event/simei-2011-international-exhibition-machinery-equipment-products-production-bottling
 https://machinesitalia.org/event/simei-2022
@@ -2064,6 +2070,7 @@ https://machinesitalia.org/event/techtextil-north-america-2020
 https://machinesitalia.org/event/techtextile-north-america-2014
 https://machinesitalia.org/event/tecna-2024
 https://machinesitalia.org/event/tecna-2026-international-exhibition-technologies-and-supplies-surfaces
+https://machinesitalia.org/event/tecna-2028-international-exhibition-technologies-and-supplies-surfaces
 https://machinesitalia.org/event/tecna-tecnargilla-2022
 https://machinesitalia.org/event/tecnargilla-2012-international-exhibition-technology-and-supplies-ceramics-and-bricks
 https://machinesitalia.org/event/tecnargilla-2014-exposicion-internacional-de-tecnologia-y-proveduria-para-la-industria
@@ -2085,6 +2092,7 @@ https://machinesitalia.org/event/vitrum-2019
 https://machinesitalia.org/event/vitrum-2021
 https://machinesitalia.org/event/vitrum-2025
 https://machinesitalia.org/event/vitrum-2025-0
+https://machinesitalia.org/event/vitrum-2027
 https://machinesitalia.org/event/vitruv-2023-demand-forum-resilient-scalable-and-secure-manufacturing
 https://machinesitalia.org/event/webinar-complimentary-2026-industrial-automation-trends-what-expect-coming-year
 https://machinesitalia.org/event/webinar-gratuito-il-made-italy-nord-america-tendenze-e-analisi-competitiva-del-settore-della
@@ -2158,8 +2166,6 @@ https://machinesitalia.org/it/italian-technology-awards
 https://machinesitalia.org/it/magazine
 https://machinesitalia.org/it/news
 https://machinesitalia.org/it/news-article/boom-industriale-messico-14-miliardi-di-dollari-40-nuovi-parchi-e-638-miliardi-di
-https://machinesitalia.org/it/news-article/il-ruolo-dellitalia-nellindustria-delle-calzature-guanajuato-tecnologia-innovazione-ed
-https://machinesitalia.org/it/news-article/macchinari-e-tecnologie-le-costruzioni-il-ruolo-strategico-dellitalia-nel-mercato
 https://machinesitalia.org/it/node/20573
 https://machinesitalia.org/it/publications
 https://machinesitalia.org/it/sectors
@@ -2167,6 +2173,7 @@ https://machinesitalia.org/it/universities
 https://machinesitalia.org/it/videos
 https://machinesitalia.org/italian-technology-awards
 https://machinesitalia.org/magazine
+https://machinesitalia.org/mass-contact
 https://machinesitalia.org/news
 https://machinesitalia.org/news-article/1-autunno-2012
 https://machinesitalia.org/news-article/10-anni-di-creativita-machines-italia
@@ -3036,6 +3043,7 @@ https://machinesitalia.org/news-article/italian-packaging-machinery-sales-exceed
 https://machinesitalia.org/news-article/italian-packaging-machinery-sales-grow-9-times-faster-italys-gdp
 https://machinesitalia.org/news-article/italian-packaging-technology-award-program
 https://machinesitalia.org/news-article/italian-packaging-technology-awards-pack-expo-2009
+https://machinesitalia.org/news-article/italian-paper-manufacturer-sofidel-makes-ohio-its-largest-global-production-hub
 https://machinesitalia.org/news-article/italian-pasta-manufacturer-andriani-begins-operations-new-london-ontario-plant
 https://machinesitalia.org/news-article/italian-pavilion-expo-pack-guadalajara-2019
 https://machinesitalia.org/news-article/italian-pavilion-expo-pack-guadalajara-2021
@@ -3120,6 +3128,7 @@ https://machinesitalia.org/news-article/italy-canada-trade-booms-italian-machine
 https://machinesitalia.org/news-article/italy-canada-trade-growth-strategies-discussed-roundtable-deputy-pm-tajani
 https://machinesitalia.org/news-article/italy-canada-trade-growth-strategies-discussed-roundtable-deputy-prime-minister
 https://machinesitalia.org/news-article/italy-casts-growing-global-presence-equipment-and-machinery
+https://machinesitalia.org/news-article/italy-climbs-fifth-us-imports-fall
 https://machinesitalia.org/news-article/italy-consolidated-second-supplier-packaging-machinery-mexico
 https://machinesitalia.org/news-article/italy-continues-peachy-life-georgia
 https://machinesitalia.org/news-article/italy-emtech-2015
@@ -3219,6 +3228,7 @@ https://machinesitalia.org/news-article/italys-caracol-expands-us-presence-new-a
 https://machinesitalia.org/news-article/italys-cavagna-groups-line-propane-equipment-offering-expands-us-market
 https://machinesitalia.org/news-article/italys-cep-opens-first-us-plant-arkansas
 https://machinesitalia.org/news-article/italys-cibra-celebrated-its-60th-birthday-march-6th-2013
+https://machinesitalia.org/news-article/italys-coster-group-expands-us-manufacturing-through-strategic-acquisition
 https://machinesitalia.org/news-article/italys-critical-minerals-strategy-driving-change
 https://machinesitalia.org/news-article/italys-davi-rolls-baltics-its-angle-roll-machinery
 https://machinesitalia.org/news-article/italys-davi-takes-italian-know-how-high-seas-africa-subsea-7
@@ -3240,6 +3250,7 @@ https://machinesitalia.org/news-article/italys-ipack-ima-selects-kellen-company-
 https://machinesitalia.org/news-article/italys-italian-trade-agency-and-us-department-commerces-selectusa-sign-memorandum
 https://machinesitalia.org/news-article/italys-its-engineering-make-canadian-debut-infrastructure-conference
 https://machinesitalia.org/news-article/italys-legacy-machine-manufacturing
+https://machinesitalia.org/news-article/italys-luve-expands-texas-manufacturing-meet-growing-data-center-demand
 https://machinesitalia.org/news-article/italys-manufacturing-confidence-rises-3-month-high
 https://machinesitalia.org/news-article/italys-national-industry-40-plan
 https://machinesitalia.org/news-article/italys-open-innovation-agrifood-programme-call-solutions
@@ -3619,6 +3630,7 @@ https://machinesitalia.org/news-article/mi-conference-keynote-chryslers-world-cl
 https://machinesitalia.org/news-article/mi-conference-keynote-enjoy-next-20-years-prepare-what-comes-later
 https://machinesitalia.org/news-article/mi-conference-keynote-ita-speaks-exports-center-stage-us-manufacturing
 https://machinesitalia.org/news-article/midwest-clean-tech-2010-september-14th-italys-commitment-sustainability-stands-evident
+https://machinesitalia.org/news-article/milan-midwest-rupes-polishes-its-american-footprint
 https://machinesitalia.org/news-article/milano-welcomes-lamiera-2017-metalfabricating-show
 https://machinesitalia.org/news-article/milestone-achievement-marchetti-autogru-spa-proudly-launches-its-very-first-unit-north
 https://machinesitalia.org/news-article/mirai-robotics-sets-sail-42m-boost-autonomous-ships
@@ -4187,9 +4199,6 @@ https://machinesitalia.org/news-article/zacatecas-state-economy-grew-41-second-q
 https://machinesitalia.org/news-article/zilmet-breaks-ground-south-carolina-keep-pace-growing-north-american-demand
 https://machinesitalia.org/news-popular
 https://machinesitalia.org/newsletter-articles
-https://machinesitalia.org/node/21698
-https://machinesitalia.org/node/22501
-https://machinesitalia.org/node/22529
 https://machinesitalia.org/node/add/news-article
 https://machinesitalia.org/office/chicago-il-usa
 https://machinesitalia.org/office/ciudad-de-mexico
